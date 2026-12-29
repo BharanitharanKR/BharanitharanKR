@@ -18,241 +18,279 @@
   <a href="mailto:bharani007bm@gmail.com">Email</a>
 </p>
 
----
+<p align="center">
+  <a href="#what-im-building-now">Building now</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#github-insights">Insights</a> ·
+  <a href="#lets-connect">Connect</a>
+</p>
 
+---
 
 ## About Me
 
-I'm **Bharanitharan K R**, Founder & CTO of **Young Frames** — a full-stack engineer, AI engineer, and product designer who builds beyond the boundaries of a single discipline.
+Hi, I'm **Bharanitharan K R**. I turn ideas into products people use.
 
-I bridge product thinking, design, engineering, and infrastructure — turning ideas into architectures, architectures into code, and code into products people can use. From crafting interfaces and engineering backend systems to exploring AI, developer tooling, and creative technology, I work across the entire product lifecycle.
+<table>
+  <tr>
+    <td><code>whoami</code></td>
+    <td>Curious by default, stubborn about quality, happiest when building</td>
+  </tr>
+  <tr>
+    <td><code>role</code></td>
+    <td>Founder &amp; CTO at <b>Young Frames</b> · Software Engineer @ <b>Coloumb</b></td>
+  </tr>
+  <tr>
+    <td><code>flow</code></td>
+    <td><code>while (true) { think() → architect() → build() → deploy() → refactor() }</code></td>
+  </tr>
+  <tr>
+    <td><code>mindset</code></td>
+    <td>Never settle for small. If it can be better, it isn't done</td>
+  </tr>
+</table>
 
-**Vision:**  
-To inspire creators to merge artistry with technical precision and redefine digital experiences.
+**Vision:** To create things that truly matter to the people who use them, so everyone gets the experience they need.
 
-[View My Portfolio](https://portfolio-bt.vercel.app) • [Experience Folder](https://drive.google.com/drive/folders/1sOk-TaXowDnSuU8Pzfrk6lIHHhEpT-Gq)
+[View My Portfolio](https://portfolio-bt.vercel.app) · [Experience Folder](https://drive.google.com/drive/folders/1sOk-TaXowDnSuU8Pzfrk6lIHHhEpT-Gq)
+
+---
+
+## What I'm Building Now
+
+<p align="center">
+  <a href="https://github.com/BharanitharanKR/NovaJS">
+    <img src="https://raw.githubusercontent.com/BharanitharanKR/NovaJS/main/assets/banner.png" width="560" alt="NovaJS" />
+  </a>
+</p>
+
+<p align="center">
+  <b>A fine-grained reactive UI framework.</b><br />
+  JSX compiles to real DOM, components run once, and only the code that reads changed state runs again.
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@nova_js/core"><img src="https://img.shields.io/npm/v/@nova_js/core?style=for-the-badge&label=%40nova_js%2Fcore&labelColor=0D1117&color=D08C05" alt="npm version" /></a>
+  <a href="https://github.com/BharanitharanKR/NovaJS"><img src="https://img.shields.io/badge/Source-0D1117?style=for-the-badge&logo=github&logoColor=00FFFF" alt="NovaJS source" /></a>
+  <a href="https://gullstone-light.vercel.app"><img src="https://img.shields.io/badge/Play%20the%20demo%20game-0D1117?style=for-the-badge&logo=threedotjs&logoColor=00FFFF" alt="Play Gullstone Light, a game built with NovaJS" /></a>
+  <a href="https://github.com/BharanitharanKR/novajs-perf"><img src="https://img.shields.io/badge/Benchmarks-0D1117?style=for-the-badge&logo=speedtest&logoColor=00FFFF" alt="NovaJS benchmarks" /></a>
+</p>
+
+### Results against React 19
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="33%"><h2>8.3× faster</h2><sub>updating 1 value in a 1,000-value panel</sub></td>
+    <td align="center" width="33%"><h2>5.8× smaller</h2><sub>counter app: 11.7 kB vs 67.5 kB, gzipped</sub></td>
+    <td align="center" width="33%"><h2>3.3 µs</h2><sub>of CPU per frame inside a live WebGL game</sub></td>
+  </tr>
+</table>
+
+Median time per frame to update the panel, lower is better:
+
+| Values changed per frame | NovaJS | React 19 | NovaJS is | Vanilla DOM (the floor) |
+| :-- | --: | --: | --: | --: |
+| 1 | **0.030 ms** | 0.250 ms | **8.3× faster** | 0.010 ms |
+| 100 | **0.070 ms** | 0.370 ms | **5.3× faster** | 0.030 ms |
+| All 1,000 | **0.340 ms** | 0.825 ms | **2.4× faster** | 0.150 ms |
+
+<sub>Each framework's fastest variant. Apple M3, headless Chromium 161, production builds, React without the React Compiler. JavaScript time only. <a href="https://github.com/BharanitharanKR/novajs-perf">Method, raw data and caveats</a>.</sub>
+
+<details>
+<summary><b>See the full benchmark chart</b></summary>
+<br />
+<p align="center">
+  <a href="https://github.com/BharanitharanKR/novajs-perf">
+    <img src="https://raw.githubusercontent.com/BharanitharanKR/novajs-perf/main/images/detail-1-update-cost.png" width="620" alt="Bar chart of update cost per frame for NovaJS, React and vanilla DOM at 1, 100 and 1,000 changed values" />
+  </a>
+</p>
+</details>
+
+**Try it**
+
+```sh
+npm create novajs@latest my-app
+```
+
+**What's inside:** signals and stores · streaming SSR and hydration · server functions · typed router · native JSX compiler in Rust
+
 ---
 
 ## Tech Stack
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="50%">
-      <h3>Design & Prototyping</h3>
-      <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,ae,blender,canva,notion&perline=6" alt="Design and prototyping tools" />
+    <td align="center" valign="top" width="50%">
+      <h3>Frontend Frameworks</h3>
+      <img src="./assets/stack/frontend.svg" alt="Frontend Frameworks icons" />
+      <br />
+      <sub>NovaJS · React · Next.js · Vue · Angular · Svelte · Expo · HTML · CSS · JavaScript · TypeScript · Vite · Electron · TanStack Query</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>UI, Styling &amp; 3D</h3>
+      <img src="./assets/stack/ui-3d.svg" alt="UI, Styling &amp; 3D icons" />
+      <br />
+      <sub>SCSS · Tailwind CSS · Bootstrap · Material UI · shadcn/ui · Radix UI · PrimeNG · styled-components · Framer Motion · GSAP · Three.js · React Three Fiber · Blender · Recharts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>Design &amp; Prototyping</h3>
+      <img src="./assets/stack/design.svg" alt="Design &amp; Prototyping icons" />
       <br />
       <sub>Figma · Photoshop · Illustrator · Adobe XD · After Effects · Blender · Canva · Notion</sub>
     </td>
-    <td align="center" width="50%">
-      <h3>Frontend Development</h3>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular,svelte,tailwind,bootstrap,threejs,vite&perline=7" alt="Frontend technologies" />
-      <br />
-      <sub>HTML · CSS · JavaScript · TypeScript · React · Next.js · Vue · Angular · Svelte · Tailwind CSS · Bootstrap · Three.js · Vite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>Backend & Database</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,python,fastapi,rust,mongodb,redis,firebase,mysql,postgresql,graphql,prisma&perline=7" alt="Backend and database technologies" />
+    <td align="center" valign="top" width="50%">
+      <h3>Backend &amp; Database</h3>
+      <img src="./assets/stack/backend.svg" alt="Backend &amp; Database icons" />
       <br />
       <sub>Node.js · NestJS · Express · TypeScript · Python · FastAPI · Rust · MongoDB · Redis · Firebase · MySQL · PostgreSQL · GraphQL · Prisma · TypeORM</sub>
     </td>
-    <td align="center">
-      <h3>Deployment & DevOps</h3>
-      <img src="https://skillicons.dev/icons?i=vercel,aws,azure,gcp,linux,docker,kubernetes,nginx,git,github,gitlab,netlify,cloudflare&perline=7" alt="Deployment and DevOps technologies" />
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>Streaming &amp; Queues</h3>
+      <img src="./assets/stack/streaming.svg" alt="Streaming &amp; Queues icons" />
+      <br />
+      <sub>Apache Kafka · Redpanda · BullMQ · Apache Spark · Redis Streams</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>Search &amp; Retrieval</h3>
+      <img src="./assets/stack/search.svg" alt="Search &amp; Retrieval icons" />
+      <br />
+      <sub>Elasticsearch · OpenSearch · Qdrant · Pinecone · Weaviate · Milvus · pgvector · LanceDB · Chroma · Meilisearch · Algolia · HNSW / Filtering · Hybrid Fusion (RRF)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>Deployment &amp; DevOps</h3>
+      <img src="./assets/stack/devops.svg" alt="Deployment &amp; DevOps icons" />
       <br />
       <sub>Vercel · AWS · Azure · GCP · Linux · Docker · Kubernetes · Nginx · Git · GitHub · GitLab · Netlify · Cloudflare</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>AI, Automation & System Design</h3>
-      <img src="https://skillicons.dev/icons?i=py,tensorflow,opencv,fastapi,bash,powershell,postman,redis&perline=7" alt="AI and automation technologies" />
-      <br />
-      <sub>Python · TensorFlow · OpenCV · FastAPI · Bash · PowerShell · Postman · Redis Streams</sub>
-      <br />
-      <sub>LangChain · LangGraph · Langfuse · RAG · Embeddings · Agent Workflows · MCP · LLM Evaluation</sub>
-    </td>
-    <td align="center">
-      <h3>Testing & Performance</h3>
-      <img src="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,webpack,babel&perline=6" alt="Testing and performance technologies" />
-      <br />
-      <sub>Jest · Vitest · Cypress · Selenium · Webpack · Babel · Lighthouse · Bundle Optimization</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>API, Tools & Productivity</h3>
-      <img src="https://skillicons.dev/icons?i=postman,swagger,notion,slack,figma,discord,trello&perline=7" alt="API and productivity tools" />
-      <br />
-      <sub>Postman · Swagger · Notion · Slack · Figma · Discord · Trello · REST APIs · WebSockets · SSE</sub>
-    </td>
-    <td align="center">
-      <h3>Cloud, Monitoring & CI/CD</h3>
-      <img src="https://skillicons.dev/icons?i=jenkins,githubactions,aws,gcp,datadog,prometheus,nginx&perline=7" alt="Cloud monitoring and CI/CD tools" />
+    <td align="center" valign="top" width="50%">
+      <h3>Cloud, Monitoring &amp; CI/CD</h3>
+      <img src="./assets/stack/monitoring.svg" alt="Cloud, Monitoring &amp; CI/CD icons" />
       <br />
       <sub>Jenkins · GitHub Actions · AWS · GCP · Datadog · Prometheus · Nginx · Docker</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>AI &amp; Agents</h3>
+      <img src="./assets/stack/ai-agents.svg" alt="AI &amp; Agents icons" />
+      <br />
+      <sub>LangChain · LangGraph · Mastra · MCP · Langfuse · TensorFlow · OpenCV · Headless Agent Canvases · Event Reducers · Approval Gates · RAG · Embeddings · LLM Evaluation</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>Workflows &amp; Automation</h3>
+      <img src="./assets/stack/workflows.svg" alt="Workflows &amp; Automation icons" />
+      <br />
+      <sub>Temporal (Durable Executions) · Apache Airflow · Kestra · Python · Bash · PowerShell</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>Testing &amp; Performance</h3>
+      <img src="./assets/stack/testing.svg" alt="Testing &amp; Performance icons" />
+      <br />
+      <sub>Jest · Vitest · Cypress · Selenium · Webpack · Babel · Lighthouse · Bundle Optimization</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>API, Tools &amp; Productivity</h3>
+      <img src="./assets/stack/api-tools.svg" alt="API, Tools &amp; Productivity icons" />
+      <br />
+      <sub>Postman · Swagger · Notion · Slack · Figma · Discord · Trello · REST APIs · WebSockets · SSE</sub>
+    </td>
+  </tr>
 </table>
-
-
 
 ---
 
-## Featured Projects & Engineering Work
+## Featured Projects
 
-### 01. NovaNote — Collaborative Knowledge & Project Workspace
-
-NovaNote brings collaborative notes, project workflows, rich-text editing, and AI assistance into one workspace.  
-Built to support teams working across documents and projects, with NeuraChat providing AI-assisted interactions.  
-Used by **20+ organizations/teams** to support collaborative knowledge work.
-
-**Technical implementation**
-- **Frontend/editor:** Next.js, React, TypeScript, TipTap, rich-text extensions, editor state and document interactions.
-- **Data layer:** Convex and PostgreSQL, with application data modeling and persistence across product workflows.
-- **AI layer:** NeuraChat, LLM API integration, context-aware interactions, and model-provider abstraction where applicable.
-- **Product engineering:** Collaborative workspace UX, project/document flows, and full-stack feature delivery.
-
-**Core engineering areas:** Rich-text editor architecture · Collaborative product workflows · Data modeling · AI integration · Full-stack application design
-
-### 02. Tracewise — LLM Observability & Tracing
-
-Tracewise explores observability for LLM-powered applications: following a request through model calls, tools, and multi-step agent execution rather than treating an AI response as a black box.
-
-**Technical implementation and concepts**
-- **Trace model:** Represent a request as a trace containing spans for model calls, retrieval steps, tool invocations, and agent transitions.
-- **LLM telemetry:** Capture model/provider, prompt and response metadata, token usage, latency, status, and error context when available.
-- **Cost analysis:** Derive per-call and per-trace cost from token counts and model-specific pricing metadata; keep pricing/version assumptions explicit.
-- **Debugging:** Correlate failures and slow spans with the parent request and downstream operations.
-- **Evaluation direction:** Compare outputs against datasets or evaluation criteria and use traces to inspect regressions.
-- **Framework alignment:** Langfuse concepts, LLM instrumentation, structured events, and trace/span relationships.
-
-**Stack and concepts:** Python · TypeScript · LLM APIs · Langfuse concepts · Structured telemetry · Tracing · Evaluation · Token/cost analysis
-
-### 03. Jev-Docs / DocJev — Decision-Driven Document Intelligence
-
-**A document-processing experiment that uses typed decisions to identify document boundaries before deterministic segmentation and retrieval.**
-
-Instead of asking a generative LLM to infer every boundary and return JSON, the pipeline uses **LiteParse → TypeSafe Jev → deterministic segmentation**. The model handles uncertain classification decisions; software applies the resulting boundaries predictably.
-
-**Technical pipeline**
-- **Extraction:** LiteParse extracts document text/layout locally before decision inference.
-- **Typed classification:** TypeSafe Jev returns typed, probabilistic decisions for document classification and boundary detection.
-- **Deterministic segmentation:** Apply predicted boundaries in application code rather than asking the model to generate the final document structure.
-- **RAG pipeline:** Segment messy document packets into coherent documents, embed those units, retrieve top-k relevant context, and pass the higher-signal context to the LLM.
-- **Evaluation:** Tested on 40 public finance documents and 100 evaluation tasks.
-
-**Reported experimental results**
-- **210 ms** document splitting.
-- **139 ms** classification.
-- **$0.0001** inference cost per document.
-- **32/32** evaluated boundaries recovered.
-
-These figures describe the reported experiment and evaluation set, not a universal performance guarantee.
-
-**Stack and concepts:** LiteParse · TypeSafe Jev · RAG · Document classification · Deterministic segmentation · Embeddings · Top-k retrieval · Document AI · Evaluation
-
-[Read the project write-up](https://www.linkedin.com/feed/update/urn:li:activity:7511078595197538304/)
-
-### 04. BHGraph — Codebase Intelligence for AI Agents
-
-**A local-first semantic code graph that helps AI coding agents answer architecture questions without repeatedly rediscovering a repository through file-by-file search.**
-
-BHGraph parses a codebase with **Tree-sitter**, builds a graph of code symbols and relationships, stores the index in SQLite, and exposes targeted exploration through MCP tools.
-
-**Technical implementation**
-- **Parsing:** Tree-sitter extracts functions, classes, routes, and other code symbols.
-- **Semantic graph:** Model call relationships and synthesize framework-level edges such as Express route-to-handler bindings, React state/render relationships, and event-emitter/listener connections.
-- **Local index:** Store the graph in SQLite inside the repository; processing remains local and telemetry is off by default.
-- **MCP interface:** `bhgraph_explore` returns connected execution paths with source context; `bhgraph_node` expands a symbol with its definition, callers, and callees.
-- **Agent integration:** Designed for Claude Code, Cursor, Codex, Gemini CLI, and other MCP-capable agents.
-
-**Reported benchmark results**
-- **40–81% fewer tool calls** across seven codebases: VS Code, Django, Tokio, OkHttp, Gin, Alamofire, and Excalidraw.
-- On VS Code (approximately **10k files**), one architecture question took **4 tool calls instead of 21** in the reported comparison.
-- The benchmark harness is available in the project repository for reproducibility.
-
-**Stack and concepts:** Tree-sitter · SQLite · MCP · Semantic code graphs · Static analysis · Call-graph traversal · Node.js · npm · Local-first indexing
-
-**Quick start:** `npx bhgraph`
-
-[Read the project write-up](https://www.linkedin.com/feed/update/urn:li:activity:7480910029093797889/) · [npm package](https://www.npmjs.com/package/bhgraph)
-
-### 05. Sedge — Local-First Knowledge Platform
-
-**A cross-platform, block-level knowledge platform and local-first alternative in the Obsidian/SiYuan space, combining structured documents, connected knowledge, search, database-like views, and AI-agent access.**
-
-Sedge was designed around explicit product and data-integrity decisions: the filesystem is the source of truth, SQLite is a rebuildable index, writes are atomic, and indexing runs asynchronously.
-
-**Technical implementation**
-- **Application architecture:** Go kernel with a TypeScript application/editor layer.
-- **Document model:** Block-level documents represented and processed with AST-oriented structures.
-- **Persistence:** Filesystem-native content storage; SQLite provides a rebuildable index rather than becoming the canonical source of truth.
-- **Search:** SQLite FTS5 for full-text search across local knowledge.
-- **Data integrity:** Atomic writes and separation of canonical content from derived indexes.
-- **Asynchronous indexing:** Index updates happen outside the critical write path to keep document operations responsive.
-- **Knowledge graph:** Connect related knowledge and expose relationships across documents.
-- **AI integration:** MCP support enables AI agents to interact with the local knowledge base through a defined interface.
-- **Distribution:** Cross-platform desktop application for macOS, Windows, and Linux.
-
-**Engineering focus:** AST-based document modeling · Filesystem-first persistence · Rebuildable indexes · Full-text search · Atomic writes · Async indexing · Knowledge graphs · MCP integration
-
-[Read the project write-up](https://www.linkedin.com/feed/update/urn:li:activity:7506074675773456385/)
-
-### 06. Frames3D — 3D for the Web
-
-Frames3D explores interactive 3D as a first-class part of web experiences, combining 3D assets, spatial interaction, and frontend engineering.
-
-**Technical implementation and optimization areas**
-- **Rendering:** Three.js/WebGL scene graph, camera, lighting, materials, and render loop.
-- **Asset pipeline:** Blender-to-web asset preparation, geometry cleanup, texture sizing, and export formats.
-- **GPU workload:** Reduce draw calls through instancing and batching where appropriate; control polygon count, shader complexity, texture resolution, and overdraw.
-- **Loading:** Use compressed assets, lazy loading, and progressive scene initialization where appropriate.
-- **Runtime profiling:** Measure frame time, frames per second, draw calls, triangle count, texture memory, and initial asset-transfer size.
-
-**Performance reporting:** GPU improvement percentages depend on the baseline scene, device/GPU, browser, resolution, and optimization. I have not inserted a fabricated percentage; add before/after measurements from the actual project to make this claim credible.
-
-**Stack:** Three.js · WebGL · JavaScript/TypeScript · Blender · Spline
-
-### 07. Bharani Farm — Interactive 3D Experience
-
-A creative 3D web project exploring spatial presentation, interactive scenes, and visual storytelling through real-time browser graphics.
-
-**Technical implementation and optimization areas**
-- Build a scene from reusable meshes, materials, lights, and camera controls.
-- Optimize geometry and textures before shipping assets to the browser.
-- Use frustum culling, level-of-detail strategies, and instancing when scene complexity warrants them.
-- Profile frame time, FPS, draw calls, triangle count, texture memory, and asset loading on representative devices.
-- Balance visual fidelity against mobile GPU limits and initial load performance.
-
-**Performance reporting:** Record a baseline and optimized run on the same device, browser, viewport, and scene. Report actual FPS/frame-time and asset-size changes; no GPU percentage is claimed without measurements.
-
-**Stack:** Three.js · JavaScript · WebGL concepts · 3D assets · Interactive web graphics
-
-### 08. Young Frames — Product & Design Engineering
-
-A design and technology venture building digital products and web experiences, with work spanning product design, frontend engineering, and full-stack delivery.
-
-**Technical implementation**
-- Product discovery and user-experience design.
-- Reusable UI patterns, responsive interfaces, and design systems.
-- Web application development and client-facing digital experiences.
-- Integration of visual identity, interaction design, and implementation details.
-
-**Stack:** React · Next.js · TypeScript · Tailwind CSS · Figma · Modern web tooling
+<table width="100%">
+  <tr>
+    <td valign="top" width="50%">
+      <h3>NovaNote</h3>
+      <b>Real-time workspace for notes, boards and projects, with AI built into the editor.</b><br /><br />
+      Block-based rich-text editor on a reactive Convex backend, so every edit syncs live to all clients. Liveblocks drives multiplayer presence and Excalidraw adds an infinite canvas. NeuraChat injects document context into LLM calls behind a swappable provider layer.<br /><br />
+      ⚡ <b>Used by 20+ teams and organizations</b><br />
+      <sub>Notes, boards, projects and AI chat in one live workspace</sub><br /><br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Convex</code> <code>PostgreSQL</code> <code>TipTap</code> <code>BlockNote</code> <code>Liveblocks</code> <code>Excalidraw</code> <code>Clerk</code> <code>EdgeStore</code> <code>OpenAI</code> <code>Gemini</code> <code>Zustand</code> <code>Radix UI</code> <code>Tailwind CSS</code>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/BharanitharanKR/Tracewise">Tracewise</a></h3>
+      <b>Traces, debugs and evaluates LLM apps and AI agents, span by span.</b><br /><br />
+      OpenTelemetry-native ingest in async Rust: spans arrive over gRPC, fan out through RabbitMQ and land in columnar ClickHouse. Quickwit indexes span payloads for full-text search, and Valkey handles caching. Query traces with raw SQL or over MCP, replay agent runs as span trees, and gate regressions with evals in CI.<br /><br />
+      ⚡ <b>Auto-traces 7+ AI frameworks and SDKs</b><br />
+      <sub>LangChain, OpenAI, Anthropic, Gemini and more, self-hosted with one command</sub><br /><br />
+      <code>Rust</code> <code>Actix Web</code> <code>Tokio</code> <code>gRPC</code> <code>OpenTelemetry</code> <code>ClickHouse</code> <code>Quickwit</code> <code>PostgreSQL</code> <code>RabbitMQ</code> <code>Valkey</code> <code>Next.js</code> <code>TypeScript</code> <code>Drizzle ORM</code> <code>AI SDK</code> <code>React Flow</code> <code>MCP</code> <code>Docker</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/BharanitharanKR/Jev-Docs">JevDocs</a></h3>
+      <b>Splits messy document packets into clean, RAG-ready files.</b><br /><br />
+      Three-stage pipeline: LiteParse runs local, layout-aware OCR; a typed decision engine emits calibrated class and boundary probabilities; a deterministic splitter maps every page exactly once. Low-margin scores are flagged for review, table grids stay atomic, and exports are SHA-256 verified. No LLM-generated JSON, no blind token chunking.<br /><br />
+      ⚡ <b>6.4× faster splitting than the LLM baseline</b><br />
+      <sub>210 ms vs 1,352 ms median, with all 10 of 10 test tables kept intact</sub><br /><br />
+      <code>Python</code> <code>LiteParse</code> <code>TypeSafe Jev</code> <code>LlamaParse</code> <code>Pydantic</code> <code>FastAPI</code> <code>Typer</code> <code>PDFium</code> <code>pypdf</code> <code>RAG</code> <code>Embeddings</code> <code>Hypothesis</code> <code>pytest</code> <code>uv</code><br /><br /><sub><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511078595197538304/">Write-up</a></sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/BharanitharanKR/BHgraph">BHGraph</a></h3>
+      <b>Gives AI coding agents a map of your codebase, so they stop grepping.</b><br /><br />
+      Tree-sitter WASM grammars parse source into ASTs, then cross-file resolution links symbols, calls and imports into one SQLite graph. Synthesized edges cover what static call graphs miss: route handlers, React state to render, event emitters. A file watcher re-indexes on save, and MCP tools return whole call paths in one round trip.<br /><br />
+      ⚡ <b>Up to 81% fewer AI agent tool calls</b><br />
+      <sub>4 calls instead of 21 on VS Code (~10k files), 58% fewer on average across 7 codebases</sub><br /><br />
+      <code>TypeScript</code> <code>Node.js</code> <code>Tree-sitter</code> <code>WebAssembly</code> <code>SQLite</code> <code>MCP</code> <code>AST</code> <code>Call graphs</code> <code>Static analysis</code> <code>Vitest</code> <code>Astro</code> <code>Cloudflare Workers</code><br /><br /><sub><a href="https://www.npmjs.com/package/bhgraph">npm</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7480910029093797889/">Write-up</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/BharanitharanKR/Sedge-">Sedge</a></h3>
+      <b>Local-first knowledge base where every block is linkable and searchable.</b><br /><br />
+      A Go kernel models documents as block-level ASTs and streams updates to an Electron client over WebSockets. The filesystem is the source of truth: writes are atomic, and SQLite FTS5 is a disposable index rebuilt asynchronously off the write path. Sync runs over S3 or WebDAV, and an MCP server exposes the graph to agents.<br /><br />
+      ⚡ <b>100% yours: zero accounts, zero telemetry</b><br />
+      <sub>One knowledge engine for macOS, Windows and Linux</sub><br /><br />
+      <code>Go</code> <code>Gin</code> <code>TypeScript</code> <code>Electron</code> <code>SQLite FTS5</code> <code>AST</code> <code>WebSockets</code> <code>MCP</code> <code>S3</code> <code>WebDAV</code> <code>Webpack</code> <code>SCSS</code> <code>Docker</code><br /><br /><sub><a href="https://www.linkedin.com/feed/update/urn:li:activity:7506074675773456385/">Write-up</a></sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3>Frames3D</h3>
+      <b>Drop-in library of interactive 3D components for the web.</b><br /><br />
+      Registry-driven catalog of Three.js scenes, GLSL shader backgrounds and Canvas effects. Typed metadata generates the live previews, editable props and code-split client barrels, keeping WebGL out of the server graph. Source ships as SHA-256 verified shards, and Playwright renders every variant headless for thumbnails.<br /><br />
+      ⚡ <b>43 interactive 3D components, ready to ship</b><br />
+      <sub>Each with live preview, editable props, full source and an AI agent prompt</sub><br /><br />
+      <code>Three.js</code> <code>WebGL</code> <code>GLSL</code> <code>Next.js</code> <code>React Server Components</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Radix UI</code> <code>shadcn/ui</code> <code>Shiki</code> <code>Playwright</code> <code>tsup</code> <code>Blender</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>Bharani Farm</h3>
+      <b>Watch crop circles form in real time across a living wheat field.</b><br /><br />
+      GPU-instanced rendering puts the whole field in the scene while custom GLSL shaders animate the stalks on the GPU. Procedural patterns drive the formations, with immersive camera modes for exploring them.<br /><br />
+      ⚡ <b>400,000 wheat stalks, animated in real time</b><br />
+      <sub>GPU-instanced and shader-driven, right in the browser</sub><br /><br />
+      <code>Three.js</code> <code>React Three Fiber</code> <code>drei</code> <code>GLSL</code> <code>WebGL</code> <code>GPU instancing</code> <code>React</code> <code>TypeScript</code> <code>Zustand</code> <code>Framer Motion</code> <code>Vite</code>
+    </td>
+    <td valign="top" width="50%">
+      <h3>Young Frames</h3>
+      <b>My studio: product design and engineering, from idea to production.</b><br /><br />
+      Client products built end to end: discovery, UX flows, tokenized design systems, server-rendered React frontends, typed APIs and cloud deployment. Interaction design and motion are engineered alongside the UI, not added at the end.<br /><br />
+      ⚡ <b>One team from first sketch to production</b><br />
+      <sub>Design, frontend, backend and cloud under one roof</sub><br /><br />
+      <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Node.js</code> <code>Tailwind CSS</code> <code>Framer Motion</code> <code>GSAP</code> <code>Three.js</code> <code>Figma</code> <code>Docker</code> <code>Vercel</code> <code>AWS</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## GitHub Insights
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bharanitharankr&show_icons=true&rank_icon=github&theme=react&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharanitharankr&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117&title_color=00FFFF" alt="Top programming languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bharanitharankr&theme=react&hide_border=true&background=0D1117&ring=00FFFF&fire=00FFFF" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=bharanitharankr&theme=react&hide_border=true&background=0D1117&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
