@@ -21,7 +21,7 @@
 <p align="center">
   <a href="#what-im-building-now">Building now</a> ·
   <a href="#tech-stack">Tech stack</a> ·
-  <a href="#featured-projects">Projects</a> ·
+  <a href="#ace-projects">Ace projects</a> ·
   <a href="#github-insights">Insights</a> ·
   <a href="#lets-connect">Connect</a>
 </p>
@@ -208,21 +208,21 @@ npm create novajs@latest my-app
 
 ---
 
-## Featured Projects
+## Ace Projects
 
 <table width="100%">
   <tr>
     <td valign="top" width="50%">
       <h3>NovaNote</h3>
-      <b>Real-time workspace for notes, boards and projects, with AI built into the editor.</b><br /><br />
-      Block-based rich-text editor on a reactive Convex backend, so every edit syncs live to all clients. Liveblocks drives multiplayer presence and Excalidraw adds an infinite canvas. NeuraChat injects document context into LLM calls behind a swappable provider layer.<br /><br />
+      <b>Slack, Jira and Confluence in one platform, with HR management and a built-in LLM.</b><br /><br />
+      Small teams get Slack-style chat, Jira-style issue tracking and Confluence-style docs in one seamless workflow, with HR and an integrated LLM alongside. Docs sync live through Yjs CRDTs, calls run on LiveKit WebRTC, events stream through Redpanda, and Elasticsearch covers search. Plugin-based modules share one data model, so work moves from chat to issue to doc without switching apps.<br /><br />
       ⚡ <b>Used by 20+ teams and organizations</b><br />
-      <sub>Notes, boards, projects and AI chat in one live workspace</sub><br /><br />
-      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Convex</code> <code>PostgreSQL</code> <code>TipTap</code> <code>BlockNote</code> <code>Liveblocks</code> <code>Excalidraw</code> <code>Clerk</code> <code>EdgeStore</code> <code>OpenAI</code> <code>Gemini</code> <code>Zustand</code> <code>Radix UI</code> <code>Tailwind CSS</code>
+      <sub>Chat, issue tracking, docs, HR and AI, all in one platform</sub><br /><br />
+      <code>Svelte</code> <code>TypeScript</code> <code>Node.js</code> <code>TipTap</code> <code>ProseMirror</code> <code>Yjs CRDT</code> <code>Hocuspocus</code> <code>WebSockets</code> <code>LiveKit</code> <code>OpenAI</code> <code>Redpanda</code> <code>Elasticsearch</code> <code>CockroachDB</code> <code>MongoDB</code> <code>MinIO</code> <code>Redis</code> <code>Electron</code> <code>Docker</code>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/BharanitharanKR/Tracewise">Tracewise</a></h3>
-      <b>Traces, debugs and evaluates LLM apps and AI agents, span by span.</b><br /><br />
+      <b>Observability platform for AI agents, with OpenTelemetry tracing, evals and SQL.</b><br /><br />
       OpenTelemetry-native ingest in async Rust: spans arrive over gRPC, fan out through RabbitMQ and land in columnar ClickHouse. Quickwit indexes span payloads for full-text search, and Valkey handles caching. Query traces with raw SQL or over MCP, replay agent runs as span trees, and gate regressions with evals in CI.<br /><br />
       ⚡ <b>Auto-traces 7+ AI frameworks and SDKs</b><br />
       <sub>LangChain, OpenAI, Anthropic, Gemini and more, self-hosted with one command</sub><br /><br />
@@ -232,7 +232,7 @@ npm create novajs@latest my-app
   <tr>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/BharanitharanKR/Jev-Docs">JevDocs</a></h3>
-      <b>Splits messy document packets into clean, RAG-ready files.</b><br /><br />
+      <b>Document splitter that turns mixed PDFs into RAG-ready files with typed AI decisions.</b><br /><br />
       Three-stage pipeline: LiteParse runs local, layout-aware OCR; a typed decision engine emits calibrated class and boundary probabilities; a deterministic splitter maps every page exactly once. Low-margin scores are flagged for review, table grids stay atomic, and exports are SHA-256 verified. No LLM-generated JSON, no blind token chunking.<br /><br />
       ⚡ <b>6.4× faster splitting than the LLM baseline</b><br />
       <sub>210 ms vs 1,352 ms median, with all 10 of 10 test tables kept intact</sub><br /><br />
@@ -240,7 +240,7 @@ npm create novajs@latest my-app
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/BharanitharanKR/BHgraph">BHGraph</a></h3>
-      <b>Gives AI coding agents a map of your codebase, so they stop grepping.</b><br /><br />
+      <b>Code intelligence for AI agents: your whole repo as a Tree-sitter graph over MCP.</b><br /><br />
       Tree-sitter WASM grammars parse source into ASTs, then cross-file resolution links symbols, calls and imports into one SQLite graph. Synthesized edges cover what static call graphs miss: route handlers, React state to render, event emitters. A file watcher re-indexes on save, and MCP tools return whole call paths in one round trip.<br /><br />
       ⚡ <b>Up to 81% fewer AI agent tool calls</b><br />
       <sub>4 calls instead of 21 on VS Code (~10k files), 58% fewer on average across 7 codebases</sub><br /><br />
@@ -250,15 +250,15 @@ npm create novajs@latest my-app
   <tr>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/BharanitharanKR/Sedge-">Sedge</a></h3>
-      <b>Local-first knowledge base where every block is linkable and searchable.</b><br /><br />
+      <b>Local-first knowledge base with block-level docs, a Go kernel and SQLite search.</b><br /><br />
       A Go kernel models documents as block-level ASTs and streams updates to an Electron client over WebSockets. The filesystem is the source of truth: writes are atomic, and SQLite FTS5 is a disposable index rebuilt asynchronously off the write path. Sync runs over S3 or WebDAV, and an MCP server exposes the graph to agents.<br /><br />
-      ⚡ <b>100% yours: zero accounts, zero telemetry</b><br />
-      <sub>One knowledge engine for macOS, Windows and Linux</sub><br /><br />
+      ⚡ <b>A second brain that works offline and talks to your AI</b><br />
+      <sub>Write, link and search all your notes on your own machine, then let AI agents use them over MCP</sub><br /><br />
       <code>Go</code> <code>Gin</code> <code>TypeScript</code> <code>Electron</code> <code>SQLite FTS5</code> <code>AST</code> <code>WebSockets</code> <code>MCP</code> <code>S3</code> <code>WebDAV</code> <code>Webpack</code> <code>SCSS</code> <code>Docker</code><br /><br /><sub><a href="https://www.linkedin.com/feed/update/urn:li:activity:7506074675773456385/">Write-up</a></sub>
     </td>
     <td valign="top" width="50%">
       <h3>Frames3D</h3>
-      <b>Drop-in library of interactive 3D components for the web.</b><br /><br />
+      <b>3D component library for the web, built on Three.js, GLSL shaders and Next.js.</b><br /><br />
       Registry-driven catalog of Three.js scenes, GLSL shader backgrounds and Canvas effects. Typed metadata generates the live previews, editable props and code-split client barrels, keeping WebGL out of the server graph. Source ships as SHA-256 verified shards, and Playwright renders every variant headless for thumbnails.<br /><br />
       ⚡ <b>43 interactive 3D components, ready to ship</b><br />
       <sub>Each with live preview, editable props, full source and an AI agent prompt</sub><br /><br />
@@ -268,7 +268,7 @@ npm create novajs@latest my-app
   <tr>
     <td valign="top" width="50%">
       <h3>Bharani Farm</h3>
-      <b>Watch crop circles form in real time across a living wheat field.</b><br /><br />
+      <b>Interactive crop-circle world in the browser, powered by WebGL and GPU instancing.</b><br /><br />
       GPU-instanced rendering puts the whole field in the scene while custom GLSL shaders animate the stalks on the GPU. Procedural patterns drive the formations, with immersive camera modes for exploring them.<br /><br />
       ⚡ <b>400,000 wheat stalks, animated in real time</b><br />
       <sub>GPU-instanced and shader-driven, right in the browser</sub><br /><br />
@@ -276,10 +276,10 @@ npm create novajs@latest my-app
     </td>
     <td valign="top" width="50%">
       <h3>Young Frames</h3>
-      <b>My studio: product design and engineering, from idea to production.</b><br /><br />
+      <b>Product studio that designs, builds and ships web apps with React, Next.js and cloud.</b><br /><br />
       Client products built end to end: discovery, UX flows, tokenized design systems, server-rendered React frontends, typed APIs and cloud deployment. Interaction design and motion are engineered alongside the UI, not added at the end.<br /><br />
-      ⚡ <b>One team from first sketch to production</b><br />
-      <sub>Design, frontend, backend and cloud under one roof</sub><br /><br />
+      ⚡ <b>Successfully worked with 33+ clients</b><br />
+      <sub>One team from first sketch to production: design, frontend, backend and cloud</sub><br /><br />
       <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Node.js</code> <code>Tailwind CSS</code> <code>Framer Motion</code> <code>GSAP</code> <code>Three.js</code> <code>Figma</code> <code>Docker</code> <code>Vercel</code> <code>AWS</code>
     </td>
   </tr>
