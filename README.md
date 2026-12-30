@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="#what-im-building-now">Building now</a> ·
+  <a href="#my-organizations">Organizations</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#ace-projects">Ace projects</a> ·
   <a href="#github-insights">Insights</a> ·
@@ -60,8 +61,8 @@ Hi, I'm **Bharanitharan K R**. I turn ideas into products people use.
 ## What I'm Building Now
 
 <p align="center">
-  <a href="https://github.com/BharanitharanKR/NovaJS">
-    <img src="https://raw.githubusercontent.com/BharanitharanKR/NovaJS/main/assets/banner.png" width="560" alt="NovaJS" />
+  <a href="https://github.com/novajs-org/NovaJS">
+    <img src="https://raw.githubusercontent.com/novajs-org/NovaJS/main/assets/banner.png" width="560" alt="NovaJS" />
   </a>
 </p>
 
@@ -72,9 +73,9 @@ Hi, I'm **Bharanitharan K R**. I turn ideas into products people use.
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@nova_js/core"><img src="https://img.shields.io/npm/v/@nova_js/core?style=for-the-badge&label=%40nova_js%2Fcore&labelColor=0D1117&color=D08C05" alt="npm version" /></a>
-  <a href="https://github.com/BharanitharanKR/NovaJS"><img src="https://img.shields.io/badge/Source-0D1117?style=for-the-badge&logo=github&logoColor=00FFFF" alt="NovaJS source" /></a>
+  <a href="https://github.com/novajs-org/NovaJS"><img src="https://img.shields.io/badge/Source-0D1117?style=for-the-badge&logo=github&logoColor=00FFFF" alt="NovaJS source" /></a>
   <a href="https://gullstone-light.vercel.app"><img src="https://img.shields.io/badge/Play%20the%20demo%20game-0D1117?style=for-the-badge&logo=threedotjs&logoColor=00FFFF" alt="Play Gullstone Light, a game built with NovaJS" /></a>
-  <a href="https://github.com/BharanitharanKR/novajs-perf"><img src="https://img.shields.io/badge/Benchmarks-0D1117?style=for-the-badge&logo=speedtest&logoColor=00FFFF" alt="NovaJS benchmarks" /></a>
+  <a href="https://github.com/novajs-org/novajs-perf"><img src="https://img.shields.io/badge/Benchmarks-0D1117?style=for-the-badge&logo=speedtest&logoColor=00FFFF" alt="NovaJS benchmarks" /></a>
 </p>
 
 ### Results against React 19
@@ -95,14 +96,14 @@ Median time per frame to update the panel, lower is better:
 | 100 | **0.070 ms** | 0.370 ms | **5.3× faster** | 0.030 ms |
 | All 1,000 | **0.340 ms** | 0.825 ms | **2.4× faster** | 0.150 ms |
 
-<sub>Each framework's fastest variant. Apple M3, headless Chromium 161, production builds, React without the React Compiler. JavaScript time only. <a href="https://github.com/BharanitharanKR/novajs-perf">Method, raw data and caveats</a>.</sub>
+<sub>Each framework's fastest variant. Apple M3, headless Chromium 161, production builds, React without the React Compiler. JavaScript time only. <a href="https://github.com/novajs-org/novajs-perf">Method, raw data and caveats</a>.</sub>
 
 <details>
 <summary><b>See the full benchmark chart</b></summary>
 <br />
 <p align="center">
-  <a href="https://github.com/BharanitharanKR/novajs-perf">
-    <img src="https://raw.githubusercontent.com/BharanitharanKR/novajs-perf/main/images/detail-1-update-cost.png" width="620" alt="Bar chart of update cost per frame for NovaJS, React and vanilla DOM at 1, 100 and 1,000 changed values" />
+  <a href="https://github.com/novajs-org/novajs-perf">
+    <img src="https://raw.githubusercontent.com/novajs-org/novajs-perf/main/images/detail-1-update-cost.png" width="620" alt="Bar chart of update cost per frame for NovaJS, React and vanilla DOM at 1, 100 and 1,000 changed values" />
   </a>
 </p>
 </details>
@@ -114,6 +115,30 @@ npm create novajs@latest my-app
 ```
 
 **What's inside:** signals and stores · streaming SSR and hydration · server functions · typed router · native JSX compiler in Rust
+
+---
+
+## My Organizations
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/novajs-org"><img src="https://github.com/novajs-org.png?size=120" width="60" alt="" /></a>
+      <h3><a href="https://github.com/novajs-org">NovaJS</a></h3>
+      <sub>The UI framework, its website and its benchmarks</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/novaBT-labs"><img src="https://github.com/novaBT-labs.png?size=120" width="60" alt="" /></a>
+      <h3><a href="https://github.com/novaBT-labs">novaBT labs</a></h3>
+      <sub>Open-source tools for AI agents: Tracewise, BHGraph, JevDocs, Sedge</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/novanote-app"><img src="https://github.com/novanote-app.png?size=120" width="60" alt="" /></a>
+      <h3><a href="https://github.com/novanote-app">NovaNote</a></h3>
+      <sub>Chat, issues, docs and HR in one workspace</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -221,7 +246,7 @@ npm create novajs@latest my-app
       <code>Svelte</code> <code>TypeScript</code> <code>Node.js</code> <code>TipTap</code> <code>ProseMirror</code> <code>Yjs CRDT</code> <code>Hocuspocus</code> <code>WebSockets</code> <code>LiveKit</code> <code>OpenAI</code> <code>Redpanda</code> <code>Elasticsearch</code> <code>CockroachDB</code> <code>MongoDB</code> <code>MinIO</code> <code>Redis</code> <code>Electron</code> <code>Docker</code>
     </td>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/BharanitharanKR/Tracewise">Tracewise</a></h3>
+      <h3><a href="https://github.com/novaBT-labs/Tracewise">Tracewise</a></h3>
       <b>Observability platform for AI agents, with OpenTelemetry tracing, evals and SQL.</b><br /><br />
       OpenTelemetry-native ingest in async Rust: spans arrive over gRPC, fan out through RabbitMQ and land in columnar ClickHouse. Quickwit indexes span payloads for full-text search, and Valkey handles caching. Query traces with raw SQL or over MCP, replay agent runs as span trees, and gate regressions with evals in CI.<br /><br />
       ⚡ <b>Auto-traces 7+ AI frameworks and SDKs</b><br />
@@ -231,7 +256,7 @@ npm create novajs@latest my-app
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/BharanitharanKR/Jev-Docs">JevDocs</a></h3>
+      <h3><a href="https://github.com/novaBT-labs/Jev-Docs">JevDocs</a></h3>
       <b>Document splitter that turns mixed PDFs into RAG-ready files with typed AI decisions.</b><br /><br />
       Three-stage pipeline: LiteParse runs local, layout-aware OCR; a typed decision engine emits calibrated class and boundary probabilities; a deterministic splitter maps every page exactly once. Low-margin scores are flagged for review, table grids stay atomic, and exports are SHA-256 verified. No LLM-generated JSON, no blind token chunking.<br /><br />
       ⚡ <b>6.4× faster splitting than the LLM baseline</b><br />
@@ -239,7 +264,7 @@ npm create novajs@latest my-app
       <code>Python</code> <code>LiteParse</code> <code>TypeSafe Jev</code> <code>LlamaParse</code> <code>Pydantic</code> <code>FastAPI</code> <code>Typer</code> <code>PDFium</code> <code>pypdf</code> <code>RAG</code> <code>Embeddings</code> <code>Hypothesis</code> <code>pytest</code> <code>uv</code><br /><br /><sub><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511078595197538304/">Write-up</a></sub>
     </td>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/BharanitharanKR/BHgraph">BHGraph</a></h3>
+      <h3><a href="https://github.com/novaBT-labs/BHgraph">BHGraph</a></h3>
       <b>Code intelligence for AI agents: your whole repo as a Tree-sitter graph over MCP.</b><br /><br />
       Tree-sitter WASM grammars parse source into ASTs, then cross-file resolution links symbols, calls and imports into one SQLite graph. Synthesized edges cover what static call graphs miss: route handlers, React state to render, event emitters. A file watcher re-indexes on save, and MCP tools return whole call paths in one round trip.<br /><br />
       ⚡ <b>Up to 81% fewer AI agent tool calls</b><br />
@@ -249,7 +274,7 @@ npm create novajs@latest my-app
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/BharanitharanKR/Sedge-">Sedge</a></h3>
+      <h3><a href="https://github.com/novaBT-labs/Sedge-">Sedge</a></h3>
       <b>Local-first knowledge base with block-level docs, a Go kernel and SQLite search.</b><br /><br />
       A Go kernel models documents as block-level ASTs and streams updates to an Electron client over WebSockets. The filesystem is the source of truth: writes are atomic, and SQLite FTS5 is a disposable index rebuilt asynchronously off the write path. Sync runs over S3 or WebDAV, and an MCP server exposes the graph to agents.<br /><br />
       ⚡ <b>A second brain that works offline and talks to your AI</b><br />
