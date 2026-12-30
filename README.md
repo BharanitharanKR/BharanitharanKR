@@ -19,8 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="#what-im-building-now">Building now</a> ·
-  <a href="#my-organizations">Organizations</a> ·
+  <a href="#where-my-products-live">Products</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#ace-projects">Ace projects</a> ·
   <a href="#github-insights">Insights</a> ·
@@ -58,103 +57,27 @@ Hi, I'm **Bharanitharan K R**. I turn ideas into products people use.
 
 ---
 
-## What I'm Building Now
-
-<p align="center">
-  <a href="https://github.com/novajs-org/NovaJS">
-    <img src="https://raw.githubusercontent.com/novajs-org/NovaJS/main/assets/banner.png" width="560" alt="NovaJS" />
-  </a>
-</p>
-
-<p align="center">
-  <b>A fine-grained reactive UI framework.</b><br />
-  JSX compiles to real DOM, components run once, and only the code that reads changed state runs again.
-</p>
-
-<p align="center">
-  <a href="https://www.npmjs.com/package/@nova_js/core"><img src="https://img.shields.io/npm/v/@nova_js/core?style=for-the-badge&label=%40nova_js%2Fcore&labelColor=0D1117&color=D08C05" alt="npm version" /></a>
-  <a href="https://github.com/novajs-org/NovaJS"><img src="https://img.shields.io/badge/Source-0D1117?style=for-the-badge&logo=github&logoColor=00FFFF" alt="NovaJS source" /></a>
-  <a href="https://gullstone-light.vercel.app"><img src="https://img.shields.io/badge/Play%20the%20demo%20game-0D1117?style=for-the-badge&logo=threedotjs&logoColor=00FFFF" alt="Play Gullstone Light, a game built with NovaJS" /></a>
-  <a href="https://github.com/novajs-org/novajs-perf"><img src="https://img.shields.io/badge/Benchmarks-0D1117?style=for-the-badge&logo=speedtest&logoColor=00FFFF" alt="NovaJS benchmarks" /></a>
-</p>
-
-### Results against React 19
+## Where My Products Live
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="33%"><h2>8.3× faster</h2><sub>updating 1 value in a 1,000-value panel</sub></td>
-    <td align="center" width="33%"><h2>5.8× smaller</h2><sub>counter app: 11.7 kB vs 67.5 kB, gzipped</sub></td>
-    <td align="center" width="33%"><h2>3.3 µs</h2><sub>of CPU per frame inside a live WebGL game</sub></td>
-  </tr>
-</table>
-
-Median time per frame to update the panel, lower is better:
-
-| Values changed per frame | NovaJS | React 19 | NovaJS is | Vanilla DOM (the floor) |
-| :-- | --: | --: | --: | --: |
-| 1 | **0.030 ms** | 0.250 ms | **8.3× faster** | 0.010 ms |
-| 100 | **0.070 ms** | 0.370 ms | **5.3× faster** | 0.030 ms |
-| All 1,000 | **0.340 ms** | 0.825 ms | **2.4× faster** | 0.150 ms |
-
-<sub>Each framework's fastest variant. Apple M3, headless Chromium 161, production builds, React without the React Compiler. JavaScript time only. <a href="https://github.com/novajs-org/novajs-perf">Method, raw data and caveats</a>.</sub>
-
-<details>
-<summary><b>See the full benchmark chart</b></summary>
-<br />
-<p align="center">
-  <a href="https://github.com/novajs-org/novajs-perf">
-    <img src="https://raw.githubusercontent.com/novajs-org/novajs-perf/main/images/detail-1-update-cost.png" width="620" alt="Bar chart of update cost per frame for NovaJS, React and vanilla DOM at 1, 100 and 1,000 changed values" />
-  </a>
-</p>
-</details>
-
-**Try it**
-
-```sh
-npm create novajs@latest my-app
-```
-
-**What's inside:** signals and stores · streaming SSR and hydration · server functions · typed router · native JSX compiler in Rust
-
----
-
-## My Organizations
-
-<table width="100%">
-  <tr>
-    <td align="center" valign="top" width="12%"><br /><a href="https://github.com/novajs-org"><img src="https://github.com/novajs-org.png?size=120" width="60" alt="" /></a></td>
-    <td valign="top">
+    <td align="center" valign="top" width="33%">
+      <br /><a href="https://github.com/novajs-org"><img src="https://github.com/novajs-org.png?size=120" width="60" alt="" /></a>
       <h3><a href="https://github.com/novajs-org">NovaJS</a></h3>
-      <b>Fine-grained reactive UI runtime with a native Rust compiler. No virtual DOM, no re-renders.</b><br /><br />
-      A Rust compiler on the Oxc parser lowers JSX to direct DOM operations and ships as N-API binaries for macOS, Linux and Windows, plus a WASI build. At runtime, a signal graph batches writes and re-runs only the computations that read what changed. Async, optimistic updates and proxy-based stores are part of the same graph. On the server: streaming SSR with hydration, server functions over a Seroval streaming codec, and a typed router.<br /><br />
-      ⚡ <b>1 of 1,000 live values updated in 0.030 ms, 8.3× faster than React 19</b><br /><br />
-      <code>Rust</code> <code>Oxc</code> <code>N-API</code> <code>WASI</code> <code>TypeScript</code> <code>Signals</code> <code>Streaming SSR</code> <code>Hydration</code> <code>Server functions</code> <code>Seroval</code> <code>Vite</code> <code>Babel</code> <code>Turborepo</code><br /><br />
-      <sub><a href="https://github.com/novajs-org/NovaJS">Framework</a> · <a href="https://novajs-site.vercel.app/docs">Docs</a> · <a href="https://github.com/novajs-org/novajs-perf">Benchmarks</a></sub>
+      <b>The UI framework</b><br /><br />
+      Home of NovaJS: the framework, its website and docs, and its benchmarks.<br /><br />
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br /><a href="https://github.com/novaBT-labs"><img src="https://github.com/novaBT-labs.png?size=120" width="60" alt="" /></a></td>
-    <td valign="top">
+    <td align="center" valign="top" width="33%">
+      <br /><a href="https://github.com/novaBT-labs"><img src="https://github.com/novaBT-labs.png?size=120" width="60" alt="" /></a>
       <h3><a href="https://github.com/novaBT-labs">novaBT labs</a></h3>
-      <b>Infrastructure for AI agents: tracing, code graphs, document pipelines and local knowledge.</b><br /><br />
-      <b><a href="https://github.com/novaBT-labs/Tracewise">Tracewise</a></b>: OpenTelemetry spans over gRPC into async Rust (Actix Web, Tokio, Tonic), queued through RabbitMQ into columnar ClickHouse, with Quickwit full-text search and SQL over traces.<br />
-      <b><a href="https://github.com/novaBT-labs/BHgraph">BHGraph</a></b>: Tree-sitter WASM grammars parse a repo into a SQLite symbol and call graph, with synthesized edges for routes, React state and event emitters, served over MCP.<br />
-      <b><a href="https://github.com/novaBT-labs/Jev-Docs">JevDocs</a></b>: layout-aware local OCR, calibrated boundary probabilities, then a deterministic splitter that maps every page exactly once and hashes exports with SHA-256.<br />
-      <b><a href="https://github.com/novaBT-labs/Sedge-">Sedge</a></b>: a Go kernel over block-level ASTs, with atomic file writes, a rebuildable SQLite FTS5 index, S3 and WebDAV sync, and MCP access.<br />
-      <b><a href="https://github.com/novaBT-labs/Agent-Skills">Agent Skills</a></b>: versioned <code>SKILL.md</code> playbooks for UI, Three.js and game work in Claude, Codex and Cursor.<br /><br />
-      ⚡ <b>Up to 81% fewer agent tool calls with BHGraph · 6.4× faster document splitting with JevDocs</b><br /><br />
-      <code>Rust</code> <code>Go</code> <code>TypeScript</code> <code>Python</code> <code>OpenTelemetry</code> <code>gRPC</code> <code>ClickHouse</code> <code>RabbitMQ</code> <code>Quickwit</code> <code>Tree-sitter</code> <code>WebAssembly</code> <code>SQLite FTS5</code> <code>MCP</code> <code>RAG</code>
+      <b>Tools for AI agents</b><br /><br />
+      Open-source tools that help AI agents see code, documents and notes, and show you what they did.<br /><br />
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br /><a href="https://github.com/novanote-app"><img src="https://github.com/novanote-app.png?size=120" width="60" alt="" /></a></td>
-    <td valign="top">
+    <td align="center" valign="top" width="33%">
+      <br /><a href="https://github.com/novanote-app"><img src="https://github.com/novanote-app.png?size=120" width="60" alt="" /></a>
       <h3><a href="https://github.com/novanote-app">NovaNote</a></h3>
-      <b>Self-hosted team workspace: chat, issue tracking, collaborative docs, HR and AI on one data model.</b><br /><br />
-     Every feature is a plugin over a shared transactional model, so a message, an issue and a document can reference each other directly. Documents merge concurrent edits with Yjs CRDTs, calls run over LiveKit WebRTC, events stream through Redpanda, and Elasticsearch indexes content across modules. CockroachDB holds the data, MinIO stores files, and it deploys with Docker Compose, Kubernetes or Helm.<br /><br />
-      ⚡ <b>One deployable stack in place of separate chat, tracker, docs and HR tools</b><br /><br />
-      <code>Svelte</code> <code>TypeScript</code> <code>Node.js</code> <code>Yjs CRDT</code> <code>ProseMirror</code> <code>WebSockets</code> <code>LiveKit</code> <code>Redpanda</code> <code>Elasticsearch</code> <code>CockroachDB</code> <code>MinIO</code> <code>Electron</code> <code>Docker</code> <code>Helm</code><br /><br />
-      <sub><a href="https://github.com/novanote-app/NovaNote-LIVE-SERVICE">Platform source</a> · <a href="https://github.com/novanote-app/Novanote-Cloud">Self-hosting</a></sub>
+      <b>The team workspace</b><br /><br />
+      Chat, issues, docs and HR in one place, plus everything needed to host it yourself.<br /><br />
     </td>
   </tr>
 </table>
