@@ -77,7 +77,7 @@ Hi, I'm **Bharanitharan K R**. I turn ideas into products people use.
       <br /><a href="https://github.com/novanote-app"><img src="https://github.com/novanote-app.png?size=120" width="60" alt="" /></a>
       <h3><a href="https://github.com/novanote-app">NovaNote</a></h3>
       <b>The team workspace</b><br /><br />
-      Chat, issues, docs and HR in one place, plus everything needed to host it yourself.<br /><br />
+      Chat, issue tracking, docs and HR for small teams, all in one place.<br /><br />
     </td>
   </tr>
 </table>
